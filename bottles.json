@@ -1,0 +1,62 @@
+[
+  {
+    "id": "wb001",
+    "brand": "AquaLite",
+    "capacityMl": 500,
+    "color": "Matte Black",
+    "material": "Stainless Steel",
+    "price": 25,
+    "weightGrams": 320,
+    "durabilityYears": 8,
+    "hotColdSupport": true,
+    "imageUrl": "https://example.com/images/aqualite-500.jpg"
+  },
+  {
+    "id": "wb002",
+    "brand": "PureSip",
+    "capacityMl": 750,
+    "color": "Clear Blue",
+    "material": "Tritan Plastic",
+    "price": 13,
+    "weightGrams": 210,
+    "durabilityYears": 3,
+    "hotColdSupport": false,
+    "imageUrl": "https://example.com/images/puresip-750.jpg"
+  },
+  {
+    "id": "wb003",
+    "brand": "GreenFlow",
+    "capacityMl": 600,
+    "color": "Transparent",
+    "material": "Glass",
+    "price": 18,
+    "weightGrams": 450,
+    "durabilityYears": 5,
+    "hotColdSupport": false,
+    "imageUrl": "https://example.com/images/greenflow-600.jpg"
+  },
+  {
+    "id": "wb004",
+    "brand": "PocketHydro",
+    "capacityMl": 350,
+    "color": "Silver",
+    "material": "Aluminum",
+    "price": 10,
+    "weightGrams": 150,
+    "durabilityYears": 4,
+    "hotColdSupport": false,
+    "imageUrl": "https://example.com/images/pockethydro-350.jpg"
+  },
+  {
+    "id": "wb005",
+    "brand": "ProTrail",
+    "capacityMl": 1000,
+    "color": "Olive Green",
+    "material": "Stainless Steel",
+    "price": 30,
+    "weightGrams": 540,
+    "durabilityYears": 10,
+    "hotColdSupport": true,
+    "imageUrl": "https://example.com/images/protrail-1000.jpg"
+  }
+]
